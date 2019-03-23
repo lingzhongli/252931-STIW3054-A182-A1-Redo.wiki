@@ -6,6 +6,7 @@ Welcome to the 252931-STIW3054-A182-A1-Redo wiki!
 
 
  **Reference:**
+
 Class Diagrams with ObjectAid. How to generate a class diagram using Eclipse with the ObjectAid plugin (https://www.youtube.com/watch?v=Foh4juv1CW4&t=6s)
 
 Install ObectAid. The ObjectAid UM Explorer is installed from within Eclipse with these steps. (https://www.objectaid.com/install-objectaid)
