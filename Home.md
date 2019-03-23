@@ -1,11 +1,43 @@
 Welcome to the 252931-STIW3054-A182-A1-Redo wiki!
 
 
-**YouTube Link:** https://youtu.be/bHhOuJZ6eBg
+# **YouTube Link:** https://youtu.be/bHhOuJZ6eBg
 
 
 
- **Reference:**
+# **Output:**
+
+
+![](https://github.com/lingzhongli/252931-STIW3054-A182-A1-Redo/blob/master/1.png)
+
+![](https://github.com/lingzhongli/252931-STIW3054-A182-A1-Redo/blob/master/2.png)
+
+![](https://github.com/lingzhongli/252931-STIW3054-A182-A1-Redo/blob/master/3.png)
+
+![](https://github.com/lingzhongli/252931-STIW3054-A182-A1-Redo/blob/master/4.png)
+
+![](https://github.com/lingzhongli/252931-STIW3054-A182-A1-Redo/blob/master/5.png)
+
+![](https://github.com/lingzhongli/252931-STIW3054-A182-A1-Redo/blob/master/6.png)
+
+![](https://github.com/lingzhongli/252931-STIW3054-A182-A1-Redo/blob/master/7.png)
+
+
+# **Wrong Input:**
+
+![](https://github.com/lingzhongli/252931-STIW3054-A182-A1-Redo/blob/master/Error%20input.png)
+
+![](https://github.com/lingzhongli/252931-STIW3054-A182-A1-Redo/blob/master/Error%20input%202.png)
+
+
+# **Class Diagram:**
+
+![](https://github.com/lingzhongli/252931-STIW3054-A182-A1-Redo/blob/master/Class%20Diagram.gif)
+
+
+
+
+#  **Reference:**
 
 Class Diagrams with ObjectAid. How to generate a class diagram using Eclipse with the ObjectAid plugin (https://www.youtube.com/watch?v=Foh4juv1CW4&t=6s)
 
